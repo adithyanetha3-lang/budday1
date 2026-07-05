@@ -1,0 +1,148 @@
+{
+  "project_name": "Bangssss Babuuuuuuuuuu Birthday Surprise",
+  "theme": "Light",
+  "archetype": "3 (Pastel & Soft) & 6 (Vibrant Play) Hybrid",
+  "design_philosophy": "A handcrafted, storybook-like, and premium digital gift. Avoid standard 'corporate' look. High use of glassmorphism, glowing accents, soft pastel gradients, and spring animations to evoke joy, surprise, and emotion.",
+  "colors": {
+    "css_variables": {
+      "--bg-base": "#FFF0F5",
+      "--color-pink": "#FFB7B2",
+      "--color-pink-glow": "#FF8FAB",
+      "--color-purple": "#CDB4DB",
+      "--color-purple-dark": "#8338EC",
+      "--color-skyblue": "#A2D2FF",
+      "--color-white": "#FFFFFF",
+      "--color-gold": "#FFD166",
+      "--color-gold-glow": "#FFB703",
+      "--text-heading": "#590D22",
+      "--text-body": "#4A4E69",
+      "--glass-bg": "rgba(255, 255, 255, 0.4)",
+      "--glass-border": "rgba(255, 255, 255, 0.6)"
+    },
+    "description": "A mix of warm, inviting pastels with high-contrast text to ensure legibility and a premium, soft feel."
+  },
+  "typography": {
+    "import_instruction": "Add Google Fonts 'Fredoka' (weights 400, 600, 700) and 'Quicksand' (weights 400, 500, 600, 700) to index.html.",
+    "headings": {
+      "font_family": "'Fredoka', sans-serif",
+      "weights": "600, 700",
+      "styling": "tracking-tight, soft drop shadow for glowing effect"
+    },
+    "body": {
+      "font_family": "'Quicksand', sans-serif",
+      "weights": "400, 500",
+      "styling": "leading-relaxed"
+    },
+    "special": {
+      "font_family": "'Courier Prime', monospace",
+      "usage": "For the typewriter effect in the Birthday Letter section."
+    }
+  },
+  "effects": {
+    "glassmorphism": "backdrop-blur-xl bg-white/40 border border-white/60 shadow-[0_8px_32px_rgba(255,143,171,0.15)] rounded-3xl",
+    "glow": "shadow-[0_0_20px_var(--color-pink-glow)] or shadow-[0_0_20px_var(--color-gold-glow)]",
+    "gradients": "bg-gradient-to-br from-[#FFF0F5] via-[#FFE5EC] to-[#E0AAFF] for sections."
+  },
+  "motion_and_interactions": {
+    "library": "framer-motion",
+    "philosophy": "Bouncy, playful spring physics. Nothing should feel rigid.",
+    "spring_defaults": {
+      "type": "spring",
+      "stiffness": 260,
+      "damping": 20
+    },
+    "hover_states": "Scale up slightly (scale: 1.05), increase glow intensity, and slightly lift off the page (-translate-y-1).",
+    "page_transitions": "Fade in with an upward float (y: 20 -> 0)."
+  },
+  "media_and_assets": {
+    "music": {
+      "placeholder_url": "https://cdn.pixabay.com/download/audio/2021/11/25/audio_967b5e4c02.mp3?filename=happy-birthday-to-you-piano-version-13976.mp3",
+      "instruction": "Add a floating mute/unmute toggle in the bottom right corner."
+    },
+    "images": {
+      "photo_gallery": [
+        "https://images.unsplash.com/photo-1511988617509-a57c8a288659?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwyfHxiZXN0JTIwZnJpZW5kcyUyMGhhdmluZyUyMGZ1bnxlbnwwfHx8fDE3ODMxODIxNTZ8MA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1536010305525-f7aa0834e2c7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwzfHxiZXN0JTIwZnJpZW5kcyUyMGhhdmluZyUyMGZ1bnxlbnwwfHx8fDE3ODMxODIxNTZ8MA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1530047139082-5435ca3c4614?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwxfHxiZXN0JTIwZnJpZW5kcyUyMGhhdmluZyUyMGZ1bnxlbnwwfHx8fDE3ODMxODIxNTZ8MA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1644945581764-66b9e8ed4893?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHw0fHxiZXN0JTIwZnJpZW5kcyUyMGhhdmluZyUyMGZ1bnxlbnwwfHx8fDE3ODMxODIxNTZ8MA&ixlib=rb-4.1.0&q=85"
+      ],
+      "cake": [
+        "https://images.unsplash.com/photo-1545696563-af8f6ec2295a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwzfHxiaXJ0aGRheSUyMGNha2UlMjBjZWxlYnJhdGlvbnxlbnwwfHx8fDE3ODMxODIxNTZ8MA&ixlib=rb-4.1.0&q=85"
+      ],
+      "stickers": "Use lucide-react icons (Heart, Star, Sparkles, Gift, PartyPopper) scaled up, colored with theme colors, and wrapped in motion.div for floating effects."
+    }
+  },
+  "sections_breakdown": [
+    {
+      "id": "landing_screen",
+      "description": "Full-height hero section. Floating balloons/stars/confetti using framer-motion and react-confetti. Huge animated heading '🎉 Happy Birthday, Bangssss Babuuuuuuuuuu! 🎂'. Glowing '🎁 Open Your Surprise' button."
+    },
+    {
+      "id": "gift_acceptance",
+      "description": "Interactive 'Yes/No' prompt. 'Yes' continues the flow. 'No' avoids the cursor (moves to random coordinates on hover/click, shrinks, eventually vanishes). Cute gift box SVG illustration."
+    },
+    {
+      "id": "surprise_reveal",
+      "description": "Triggered by 'Yes'. Gift opening animation (using framer-motion), huge confetti explosion via 'canvas-confetti', and fireworks."
+    },
+    {
+      "id": "choose_your_gift",
+      "description": "Three animated interactive gift boxes: 'Memories', 'Birthday Letter', 'Secret Surprise'. Clicking them scrolls/reveals the respective sections."
+    },
+    {
+      "id": "photo_gallery",
+      "description": "Polaroid-style cards randomly tilted. Floating layout or Swiper carousel. Use 'photo_gallery' images from media_and_assets. Add cute captions in handwriting style."
+    },
+    {
+      "id": "birthday_letter",
+      "description": "Envelope illustration. Clicking it opens it, unfolding a letter with a typewriter effect (use framer-motion stagger or a typewriter library). Glowing hearts float up."
+    },
+    {
+      "id": "secret_surprise",
+      "description": "Mystery box component. Clicking it randomly generates a cute quote, GIF, or 'coupon' (e.g., Free Treat, Movie Night). Use a state to handle random selections."
+    },
+    {
+      "id": "birthday_cake",
+      "description": "Large animated cake illustration. Candles are lit. User clicks a 'Blow Candles' button (or clicks candles) to trigger a smoke animation (SVG or Framer Motion particles) and turn the lights dim briefly."
+    },
+    {
+      "id": "make_a_wish",
+      "description": "A glowing star button saying 'I Made My Wish'. Clicking it releases a burst of stars."
+    },
+    {
+      "id": "friendship_timeline",
+      "description": "Vertical scroll-triggered timeline using framer-motion 'whileInView'. Highlights funny/sweet milestones."
+    },
+    {
+      "id": "memory_wall",
+      "description": "Scrapbook aesthetic. Overlapping polaroids taped to the screen. Use lucide icons as scattered stickers."
+    },
+    {
+      "id": "compliment_generator",
+      "description": "Interactive button. Clicking generates a random sweet compliment on screen with bouncy text."
+    },
+    {
+      "id": "friendship_meter",
+      "description": "Animated progress bar that fills up to '∞ Infinite Friendship' on scroll. Shiny gradient fill."
+    },
+    {
+      "id": "final_surprise",
+      "description": "Giant beating heart animation. Intense fireworks and confetti rain. A very emotional 'I love you' message."
+    },
+    {
+      "id": "ending_screen",
+      "description": "Footer section. Text: 'I hope this made you smile'. Button: 'Replay the Surprise' to reset state to the top."
+    }
+  ],
+  "technical_instructions": {
+    "libraries_to_install": [
+      "framer-motion",
+      "canvas-confetti",
+      "lucide-react",
+      "clsx",
+      "tailwind-merge"
+    ],
+    "testing": "All interactive buttons and significant sections MUST include `data-testid` attributes (e.g., `data-testid='open-surprise-button'`).",
+    "architecture": "Single Page Application using React. Control the flow via states (e.g., `step=1` for Landing, `step=2` for Gift Acceptance) so it truly feels like a sequential experience rather than just a long webpage, OR unlock sections vertically upon completing the previous section's interaction."
+  }
+}
